@@ -1,0 +1,5 @@
+streamlit==1.52.1
+opencv-python-headless
+numpy
+tensorflow
+mediapipe
